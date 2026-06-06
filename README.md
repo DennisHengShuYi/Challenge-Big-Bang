@@ -24,8 +24,8 @@ node --version
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd VersaAsia-IV
+   git clone https://github.com/DennisHengShuYi/Challenge-Big-Bang.git
+   cd Challenge-Big-Bang
    ```
 
 2. **Run the script**
