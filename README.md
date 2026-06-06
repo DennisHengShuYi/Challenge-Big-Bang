@@ -1,24 +1,3 @@
-# Big Bang Generator
-
-A script that simulates when the next Big Bang will happen by iterating through numbers 1–100 and replacing multiples of the two prime numbers (3 and 5) with special words.
-
-## Rules
-
-- Divisible by **3** → `"BIG"`
-- Divisible by **5** → `"BANG"`
-- Divisible by **3 and 5** → `"BIGBANG"`
-- Otherwise → the number as a string
-
-## Prerequisites
-
-- [Node.js](https://nodejs.org/) (v14 or higher)
-
-Verify your installation:
-
-```bash
-node --version
-```
-
 ## How to Run
 
 1. **Clone the repository**
@@ -50,13 +29,4 @@ node --version
 
 ```json
 ["1","2","BIG","4","BANG","BIG","7","8","BIG","BANG","11","BIG","13","14","BIGBANG","16","17","BIG","19","BANG", ...]
-```
-
-## File Structure
-
-```
-.
-├── big_bang.js    # Main script
-├── output.json    # Generated output (created on run)
-└── README.md      # This file
-```
+`
